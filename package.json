@@ -1,0 +1,84 @@
+{
+  "name": "agh-tauri-model",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "桌面端模型选择与参数配置插件（AGH 版）：读取模型能力预设与端点模型列表、读写 settings.yaml 中的模型命名空间，并在设置面板中编辑 provider 与模型列表。",
+  "author": "Hairyf <wwu710632@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/dsh-tauri/deepseek-harness-desktop/tree/main/packages/builtin-plugin-model",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-tauri/deepseek-harness-desktop.git"
+  },
+  "bugs": "https://github.com/dsh-tauri/deepseek-harness-desktop/issues",
+  "keywords": [
+    "agh",
+    "plugin",
+    "tauri",
+    "models",
+    "model-capabilities",
+    "vision"
+  ],
+  "sideEffects": false,
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "extensions",
+    "LICENSE",
+    "README.md",
+    "skills"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "provides": [
+      "tool",
+      "skills",
+      "ui"
+    ],
+    "plugins": [
+      {
+        "export": "tauriModelPlugin",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-tauri-model",
+        "inject": [
+          "tools",
+          "skills",
+          "services"
+        ],
+        "metadata": {
+          "displayName": "桌面端模型配置",
+          "summary": "读取模型能力预设与端点模型列表，读写 settings.yaml 的模型命名空间，并提供设置面板。",
+          "description": "通过本机桌面端 HTTP 接口读取 pi-ai 与 litellm 合并的模型能力预设、按命名空间或自定义 baseURL 拉取端点模型列表，对同一份 settings.yaml 执行等价的 settings 路径操作，并在 AGH 设置面板中提供 provider 与模型列表编辑界面。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "桌面端模型配置",
+              "summary": "读取模型能力预设与端点模型列表，读写 settings.yaml 的模型命名空间，并提供设置面板。",
+              "description": "通过本机桌面端 HTTP 接口读取 pi-ai 与 litellm 合并的模型能力预设、按命名空间或自定义 baseURL 拉取端点模型列表，对同一份 settings.yaml 执行等价的 settings 路径操作，并在 AGH 设置面板中提供 provider 与模型列表编辑界面。"
+            }
+          }
+        }
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:agh-tauri-model",
+        "path": "./extensions/main/agnes.client.json"
+      }
+    ],
+    "metadata": {
+      "displayName": "桌面端模型配置",
+      "summary": "读取模型能力预设与端点模型列表，读写 settings.yaml 的模型命名空间，并提供设置面板。",
+      "description": "通过本机桌面端 HTTP 接口读取 pi-ai 与 litellm 合并的模型能力预设、按命名空间或自定义 baseURL 拉取端点模型列表，对同一份 settings.yaml 执行等价的 settings 路径操作，并在 AGH 设置面板中提供 provider 与模型列表编辑界面。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "桌面端模型配置",
+          "summary": "读取模型能力预设与端点模型列表，读写 settings.yaml 的模型命名空间，并提供设置面板。",
+          "description": "通过本机桌面端 HTTP 接口读取 pi-ai 与 litellm 合并的模型能力预设、按命名空间或自定义 baseURL 拉取端点模型列表，对同一份 settings.yaml 执行等价的 settings 路径操作，并在 AGH 设置面板中提供 provider 与模型列表编辑界面。"
+        }
+      }
+    }
+  }
+}

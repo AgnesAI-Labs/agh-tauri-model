@@ -1,0 +1,60 @@
+/* 桌面端模型配置面板样式（对应 source/src/client/models/styles.ts 的视觉层次）。 */
+.agh-tauri-model {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.agh-tauri-model__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.agh-tauri-model__label {
+  min-width: 96px;
+  color: var(--agh-text-secondary, #666);
+}
+
+.agh-tauri-model__input,
+.agh-tauri-model__select {
+  flex: 1 1 auto;
+  padding: 4px 8px;
+  border: 1px solid var(--agh-border, #d0d0d0);
+  border-radius: 6px;
+  background: var(--agh-surface, #fff);
+  color: inherit;
+}
+
+.agh-tauri-model__button {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--agh-border, #d0d0d0);
+  background: var(--agh-surface, #fff);
+  cursor: pointer;
+}
+
+.agh-tauri-model__button--danger {
+  color: #b42318;
+  border-color: #f3b6b0;
+}
+
+.agh-tauri-model__hint {
+  color: var(--agh-text-tertiary, #888);
+  font-size: 12px;
+}
+
+.agh-tauri-model__error {
+  color: #b42318;
+  font-size: 12px;
+}
+
+.agh-tauri-model__card {
+  border: 1px solid var(--agh-border, #e2e2e2);
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

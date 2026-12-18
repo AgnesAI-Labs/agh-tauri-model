@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-tauri-model",
+  "version": "1.0.0",
+  "canonicalId": "npm:dsh-tauri-model@1.0.0",
+  "originRepo": "dsh-tauri/deepseek-harness-desktop",
+  "sourceDigest": "sha256:4d83f496d00f76c42152de50e395f373e59b10b7cebaadd7065a6780e1f89dfd",
+  "candidateDigest": "sha256:9e9856f43c02b6b2961a49815916441ec0f9b62f57b9212d210f86599256552f",
+  "updatedAt": "2026-12-18T03:36:11.915Z"
+}
